@@ -48,11 +48,11 @@ spec:
             initialDelaySeconds: 5
             periodSeconds: 5
           volumeMounts:
-            - name: data-julien
+            - name: relais-data-julien
               mountPath: /var/lib/postgresql/data
   volumeClaimTemplates:
     - metadata:
-        name: data-julien
+        name: relais-data-julien
       spec:
         accessModes:
           - ReadWriteOnce
