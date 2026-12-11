@@ -9,9 +9,3 @@ spec:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
   storageClassName: relais-local
-  claimRef:
-    namespace: julien
-    name: relais-data-relais-db-0
-  hostPath:
-    path: /mnt/data/relais-julien
-    type: DirectoryOrCreate
