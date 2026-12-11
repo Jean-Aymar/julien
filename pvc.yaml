@@ -11,3 +11,11 @@ spec:
   storageClassName: relais-local
   local:
     path: /var/lib/relais-data-julien
+  nodeAffinity:
+    required:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: kubernetes.io/hostname
+              operator: In
+              values:
+                - vm-eleve-worker-1
