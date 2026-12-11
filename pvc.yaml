@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: relais-data
+spec:
+  capacity:
+    storage: 1Gi
+  accessModes:
+    - ReadWriteOnce
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: relais-local
+  claimRef:
+    namespace: julien
+    name: relais-data-relais-db-julien
+  hostPath:
+    path: /mnt/data/relais-julien
+    type: DirectoryOrCreate
