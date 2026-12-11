@@ -9,3 +9,5 @@ spec:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
   storageClassName: relais-local
+  local:
+    path: /var/lib/relais-data-julien
